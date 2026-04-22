@@ -1,0 +1,40 @@
+# Build artifacts
+build/
+bin/
+obj/
+*.exe
+*.dll
+*.lib
+*.pdb
+*.exp
+*.sln
+*.vcxproj
+*.filters
+*.user
+
+# IDE and System
+.vs/
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.user
+
+# Agent and temporary files
+.agent/
+.agents/
+.claude/
+.cache/
+temp-skills/
+imgui.ini
+
+# Common C++ junk
+x64/
+Debug/
+Release/
+ipch/
+*.aps
+*.ncb
+*.opensdf
+*.sdf
+*.cache

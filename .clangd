@@ -1,0 +1,11 @@
+CompileFlags:
+  Add: [
+    "-Ic:/Users/rene_/Documents/NEW_TRAINER/include",
+    "-Ic:/Users/rene_/Documents/NEW_TRAINER/src",
+    "-isystem", "c:/Users/rene_/Documents/NEW_TRAINER/vendor/libmem/include",
+    "-isystem", "c:/Users/rene_/Documents/NEW_TRAINER/vendor/libmem/internal",
+    "-Ic:/Users/rene_/Documents/NEW_TRAINER/vendor/imgui",
+    "-Ic:/Users/rene_/Documents/NEW_TRAINER/vendor/imgui/backends",
+    "-std=c++23",
+    "-Wall"
+  ]
